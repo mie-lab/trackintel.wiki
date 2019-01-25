@@ -12,6 +12,7 @@ CREATE TABLE positionfixes
   tracked_at timestamp without time zone NOT NULL,
   latitude double precision NOT NULL,
   longitude double precision NOT NULL,
+  elevation double precision,
   accuracy double precision,
   geom geometry(Point,4326),
 
