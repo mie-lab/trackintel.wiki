@@ -9,6 +9,6 @@ trackintel is a framework for the processing of human mobility and movement data
 
 Non-standardized methods and algorithms are explicitly denoted as *experimental* and (whenever possible) separated from the standardized methods. 
 
-For information about the trackintel data models that are used throughout the framework, please refer to the [Data Model page](https://github.com/mie-lab/trackintel/wiki/Data-Model). For a quick deployment to a PostGIS database, you can use the SQL commands given at [Data Model page (SQL)](https://github.com/mie-lab/trackintel/wiki/Data-Model).
+For information about the trackintel data models that are used throughout the framework, please refer to the [Data Model page](https://github.com/mie-lab/trackintel/wiki/Data-Model). For a quick deployment to a PostGIS database, you can use the SQL commands given at [Data Model page (SQL)](https://github.com/mie-lab/trackintel/wiki/Data-Model-(SQL)).
 
 For general notes, please refer to the [Notes page](https://github.com/mie-lab/trackintel/wiki/Notes).
