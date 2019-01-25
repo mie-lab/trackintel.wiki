@@ -1,4 +1,4 @@
-For a general description of the data model, please refer to the [Data Model page](https://github.com/dominikbucher/trackintel/wiki/Data-Model). You can download the complete SQL script here.
+For a general description of the data model, please refer to the [Data Model page](https://github.com/mie-lab/trackintel/wiki/Data-Model). You can download the complete SQL script here.
 
 The **positionfixes** table contains all position fixes of all users. They are not only linked to a user, but also to an trip leg or a staypoint.
 ```{sql}
